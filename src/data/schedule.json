@@ -360,9 +360,9 @@
     "code": "WK08",
     "id": 31389,
     "matches": {
-      "2": {
+      "3": {
         "id": 719948560,
-        "weekOrder": 3,
+        "weekOrder": 4,
         "squads": {
           "away": {
             "score": {
@@ -662,7 +662,7 @@
         "date": {
           "startDate": "2026-02-15",
           "startTime": "18:00:00",
-          "utcMatchStart": "2026-02-16T01:00:00.000Z"
+          "utcMatchStart": "2026-02-16T00:00:00.000Z"
         },
         "status": {
           "period": 4,
@@ -687,7 +687,7 @@
           "id": 623,
           "code": "WJFSS",
           "name": "WestJet Field at Scotiabank Saddledome",
-          "timeZone": "America/Edmonton"
+          "timeZone": "America/Regina"
         },
         "winningSquadId": 539
       }
